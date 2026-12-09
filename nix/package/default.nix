@@ -23,8 +23,6 @@ python3Packages.buildPythonApplication {
   inherit (pyproject) version;
   pyproject = true;
 
-  __structuredAttrs = true;
-
   src = ../../.;
 
   nativeBuildInputs = [
@@ -103,20 +101,20 @@ python3Packages.buildPythonApplication {
 
   pythonRemoveDeps = lib.optional (!withJXLSupport) "pillow_jxl";
   pythonRelaxDeps = [
-    "numpy"
-    "pillow"
-    "pillow-avif-plugin"
-    "pillow-heif"
-    "pillow-jxl-plugin"
-    "py7zr"
+    #"numpy"
+    #"pillow"
+    #"pillow-avif-plugin"
+    #"pillow-heif"
+    #"pillow-jxl-plugin"
+    #"py7zr"
     "pyside6"
     "rarfile"
-    "rawpy"
+    #"rawpy"
     "requests"
     "semver"
-    "Send2Trash"
+    #"Send2Trash"
     "structlog"
-    "typing-extensions"
+    #"typing-extensions"
     "wcmatch"
   ];
 
