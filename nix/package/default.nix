@@ -117,6 +117,7 @@ python3Packages.buildPythonApplication {
     "Send2Trash"
     "structlog"
     "typing-extensions"
+    "wcmatch"
   ];
 
   # HACK: All tests fail with Python: Aborted for unknown reasons.
